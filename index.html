@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#070a10"><meta name="description" content="A cinematic stickman sword-fighting game in the rain.">
+<meta property="og:title" content="Kagefall"><meta property="og:description" content="One blade. One gate. One night of rain."><meta property="og:type" content="website">
+<title>Kagefall</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23070a10'/%3E%3Cpath d='M7 26 26 5l-2 6L10 27z' fill='%23d81f33'/%3E%3C/svg%3E">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <div id="vitals"><div id="hp" class="bar"><u></u><i></i></div><div id="meter" class="bar"><i></i></div><div id="ulthint">Thousand Cuts ready <kbd>U</kbd></div></div>
+  <div id="score"><b>0</b><span></span></div>
+  <div id="style"><div id="rank"></div><div id="combo"><b>0</b>hits<div><i></i></div></div></div>
+  <div id="boss"><span></span><div class="bar"><u></u><i></i></div></div>
+  <div id="hint"><kbd>A</kbd><kbd>D</kbd> Run <kbd>J</kbd> Slash <kbd>K</kbd> Heavy <kbd>L</kbd> Kick <kbd>Shift</kbd> Guard <kbd>Space</kbd> Roll</div>
+  <div id="foes"></div><div id="callout"></div>
+</div>
+<div id="banner" role="status"></div>
+<div id="touch"><div id="stick"><i></i></div>
+  <div id="pads"><button data-t="ult">Ult</button><button data-t="block">Guard</button><button data-t="dodge">Roll</button><button data-t="jump">Jump</button><span></span><button data-t="kick">Kick</button><button data-t="heavy">Heavy</button><button data-t="light">Slash</button></div>
+  <button id="tpause" data-t="pause" aria-label="Pause">II</button></div>
+<div id="menu" hidden></div>
+<div id="load"><span>Kagefall</span><div><i></i></div></div>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
